@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3 uid="uid://bfws3o00xu06"]
+
+[ext_resource type="Script" uid="uid://7gad5wjx8fa2" path="res://scripts/battle/defs/character_def.gd" id="1_lgtbk"]
+
+[resource]
+script = ExtResource("1_lgtbk")
+id = "wolf_001"
+display_name = "wolf_001"
+metadata/_custom_type_script = "uid://7gad5wjx8fa2"

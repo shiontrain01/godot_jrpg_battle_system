@@ -1,0 +1,94 @@
+[gd_scene load_steps=3 format=3 uid="uid://ig7ktm758n43"]
+
+[ext_resource type="Script" uid="uid://dxuuuu4pbj507" path="res://scripts/battle/runtime/battle_director.gd" id="1_paq1e"]
+[ext_resource type="Script" uid="uid://52ind2lb0bi8" path="res://scripts/battle/runtime/position_node.gd" id="2_41pnq"]
+
+[node name="BattleScene" type="Node2D"]
+
+[node name="BattleDirector" type="Node" parent="."]
+script = ExtResource("1_paq1e")
+metadata/_custom_type_script = "uid://dxuuuu4pbj507"
+
+[node name="PositionNodes" type="Marker2D" parent="."]
+script = ExtResource("2_41pnq")
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A1" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A1"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A2" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A2"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A3" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A3"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A4" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A4"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A5" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A5"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="A6" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "A6"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E1" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E1"
+side = "enemy"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E2" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E2"
+side = "enemy"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E3" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E3"
+side = "enemy"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E4" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E4"
+side = "enemy"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E5" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E5"
+side = "enemy"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="E6" type="Marker2D" parent="PositionNodes"]
+script = ExtResource("2_41pnq")
+node_id = "E6"
+side = "enemy"
+row_band = "back"
+metadata/_custom_type_script = "uid://52ind2lb0bi8"
+
+[node name="Units" type="Node2D" parent="."]
+
+[node name="BattleUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

@@ -1,0 +1,27 @@
+[gd_resource type="SpriteFrames" load_steps=4 format=3 uid="uid://b1yaa8035fdvm"]
+
+[ext_resource type="Texture2D" uid="uid://b5mmr5tqrn1q4" path="res://assets/sprites/riona1.png" id="1_rk6la"]
+[ext_resource type="Texture2D" uid="uid://cebxbdope3wsa" path="res://assets/sprites/riona2.png" id="2_hgnb1"]
+[ext_resource type="Texture2D" uid="uid://ch24hgv4cmpfs" path="res://assets/sprites/riona3.png" id="3_uk8ul"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_rk6la")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hgnb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_uk8ul")
+}],
+"loop": true,
+"name": &"normalAttack",
+"speed": 5.0
+}]

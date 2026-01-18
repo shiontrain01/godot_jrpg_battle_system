@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://cqndxteeqdapq"]
+
+[ext_resource type="Script" uid="uid://ba1h61jwbev5m" path="res://scripts/battle/runtime/battle_unit.gd" id="1_yonb6"]
+[ext_resource type="SpriteFrames" uid="uid://b1yaa8035fdvm" path="res://assets/sprites/hero_001_frames.tres" id="2_u04w2"]
+
+[node name="BattleUnit" type="Node2D"]
+script = ExtResource("1_yonb6")
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="anim" type="AnimatedSprite2D" parent="Node2D"]
+sprite_frames = ExtResource("2_u04w2")
+animation = &"normalAttack"

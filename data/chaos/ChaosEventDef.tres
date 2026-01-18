@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3 uid="uid://bjhwi7f0l1du2"]
+
+[ext_resource type="Script" uid="uid://7gad5wjx8fa2" path="res://scripts/battle/defs/character_def.gd" id="1_8oxkt"]
+
+[resource]
+script = ExtResource("1_8oxkt")
+metadata/_custom_type_script = "uid://7gad5wjx8fa2"

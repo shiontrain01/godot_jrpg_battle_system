@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharacterDef" load_steps=2 format=3 uid="uid://bcuf2ob1a5uws"]
+
+[ext_resource type="Script" uid="uid://7gad5wjx8fa2" path="res://scripts/battle/defs/character_def.gd" id="1_o4vns"]
+
+[resource]
+script = ExtResource("1_o4vns")
+id = "hero_001"
+display_name = "Hero"
+max_hp = 120
+spd = 12
+weapon_range = "M"
+metadata/_custom_type_script = "uid://7gad5wjx8fa2"
